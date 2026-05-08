@@ -56,12 +56,7 @@ public class AboutDialogFragment extends GenericDialogFragment {
 
         //set the close button
         Button closeButton = contentView.findViewById(getResourceID("closeButton"));
-        closeButton.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                dismiss();
-            }
-        });
+        closeButton.setOnClickListener(view -> dismiss());
 
         // Create the AlertDialog object and return it
         return createDialog();
